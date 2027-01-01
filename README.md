@@ -16,6 +16,10 @@ A console application that recommends walking routes around Gdańsk, Gdynia and 
 - Generates a PDF report with route pages, charts and a comparison table
 - Database admin menu: statistics, integrity check and backup
 
+## Generated PDF report
+
+![Three pages of the report: route details, match scores and comparison table](docs/report.png)
+
 ## Run it
 
 ```bash
